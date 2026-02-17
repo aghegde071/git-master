@@ -1,3 +1,2 @@
 Git learning day 1
 Git log shows commit history.
-My name is akshay Hegde
