@@ -1,1 +1,2 @@
 Git learning day 1
+Git log shows commit history.
